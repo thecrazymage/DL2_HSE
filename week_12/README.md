@@ -1,6 +1,6 @@
 # Generative models in 3D CV
 
-Lecturer and seminarian: [Mishan Aliev](https://www.hse.ru/org/persons/885876805/)
+Lecturer and seminarian: [Mishan Aliev](https://www.hse.ru/org/persons/885876805/).
 
 Recordings (in Russian): [lecture](???), [seminar](???).
 
