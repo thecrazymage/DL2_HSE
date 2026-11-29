@@ -1,6 +1,6 @@
 # Segmentation and Detection
 
-Lecturer and seminarian: [Alexander Oganov](https://www.hse.ru/org/persons/956617478/)
+Lecturer and seminarian: [Alexander Oganov](https://www.hse.ru/org/persons/956617478/).
 
 Recordings (in Russian): [lecture](https://youtu.be/Ka5szJUViJo), [seminar](https://youtu.be/MOSrll3aFyY).
 

@@ -1,6 +1,6 @@
 # The Evolution of Transformers
 
-Lecturer and seminarian: [Askar Tsyganov](https://fallnlove.github.io/)
+Lecturer and seminarian: [Askar Tsyganov](https://fallnlove.github.io/).
 
 Recordings (in Russian): [lecture](https://youtu.be/9IJ3ApucORo), [seminar](https://youtu.be/HQLzOn2_Kcc).
 

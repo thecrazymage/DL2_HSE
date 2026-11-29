@@ -1,6 +1,6 @@
 # Generative Models: Diffusion models
 
-Lecturer and seminarian: [Denis Rakitin](https://www.hse.ru/org/persons/190910999/)
+Lecturer and seminarian: [Denis Rakitin](https://www.hse.ru/org/persons/190910999/).
 
 Recordings (in Russian): [lecture and seminar](???).
 

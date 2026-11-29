@@ -1,6 +1,6 @@
 # Practical diffusion models
 
-Lecturer and seminarian: [Nikita Starodubcev](https://scholar.google.com/citations?user=o6pRm_gAAAAJ&hl=ru)
+Lecturer and seminarian: [Nikita Starodubcev](https://scholar.google.com/citations?user=o6pRm_gAAAAJ&hl=ru).
 
 Recordings (in Russian): [lecture and seminar](???).
 

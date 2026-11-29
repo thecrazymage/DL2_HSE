@@ -1,6 +1,6 @@
 # Practical Challenges in Agentic Reinforcement Learning for LLMs
 
-Lecturer and seminarian: [Timofey Smirnov](https://www.linkedin.com/in/timothyxp/)
+Lecturer and seminarian: [Timofey Smirnov](https://www.linkedin.com/in/timothyxp/).
 
 Recordings (in Russian): [lecture and seminar](https://youtu.be/NcEaaqGwpAc).
 

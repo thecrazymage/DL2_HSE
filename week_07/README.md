@@ -1,6 +1,6 @@
 # Self-Supervised Vision Models
 
-Lecturer and seminarian: [Alexander Oganov](https://www.hse.ru/org/persons/956617478/)
+Lecturer and seminarian: [Alexander Oganov](https://www.hse.ru/org/persons/956617478/).
 
 Recordings (in Russian): [lecture](https://youtu.be/jGMhAkkK-pw), [seminar](https://youtu.be/r_yafKPwIfg).
 

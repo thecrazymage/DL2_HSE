@@ -1,6 +1,6 @@
 # Essentials of GPU, Deep Learning Bottlenecks, and Benchmarking Basics
 
-Lecturer and seminarian: [Fedor Velikonivtsev](https://www.hse.ru/org/persons/816100677/)
+Lecturer and seminarian: [Fedor Velikonivtsev](https://www.hse.ru/org/persons/816100677/).
 
 Recordings (in Russian): [lecture](https://youtu.be/DPbKXDF1Ags), [seminar](https://youtu.be/pgiZy7c5QF0).
 
