@@ -1,4 +1,4 @@
-# Basics of Graph Machine Leanring
+# Basics of Graph Machine Learning
 
 Lecturer and seminarian: [Elfat Sabitov](https://www.hse.ru/staff/ElfatSabitov/).
 
